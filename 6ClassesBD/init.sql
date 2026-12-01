@@ -1,0 +1,44 @@
+CREATE DATABASE IF NOT EXISTS seisclasses_db;
+USE seisclasses_db;
+
+CREATE TABLE IF NOT EXISTS ciclista (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    idade INT NOT NULL,
+    nivel VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS trilha (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    distancia_km DOUBLE NOT NULL,
+    dificuldade VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS mascara_madeira (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    origem VARCHAR(255) NOT NULL,
+    tipo_madeira VARCHAR(255) NOT NULL,
+    altura_cm DOUBLE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS mascara_pintada (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    cor_principal VARCHAR(100) NOT NULL,
+    estilo VARCHAR(150) NOT NULL,
+    preco DOUBLE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS mascara_cerimonial (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    finalidade VARCHAR(255) NOT NULL,
+    estado_conservacao VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS penteado_curto (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    cor VARCHAR(100) NOT NULL,
+    textura VARCHAR(150) NOT NULL,
+    comprimento_cm DOUBLE NOT NULL
+);

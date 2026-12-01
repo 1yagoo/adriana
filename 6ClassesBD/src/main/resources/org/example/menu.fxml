@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<AnchorPane prefHeight="560.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.MenuController">
+    <children>
+        <Label layoutX="340.0" layoutY="45.0" style="-fx-font-size: 20px; -fx-font-weight: bold;" text="6Classes" />
+        <Label layoutX="225.0" layoutY="88.0" text="Selecione uma classe para abrir o CRUD e os métodos:" />
+        <Button layoutX="115.0" layoutY="145.0" prefHeight="44.0" prefWidth="240.0" onAction="#abrirCiclista" text="Ciclista" />
+        <Button layoutX="405.0" layoutY="145.0" prefHeight="44.0" prefWidth="240.0" onAction="#abrirTrilha" text="Trilha" />
+        <Button layoutX="115.0" layoutY="215.0" prefHeight="44.0" prefWidth="240.0" onAction="#abrirMascaraMadeira" text="Máscara de Madeira" />
+        <Button layoutX="405.0" layoutY="215.0" prefHeight="44.0" prefWidth="240.0" onAction="#abrirMascaraPintada" text="Máscara Pintada" />
+        <Button layoutX="115.0" layoutY="285.0" prefHeight="44.0" prefWidth="240.0" onAction="#abrirMascaraCerimonial" text="Máscara Cerimonial" />
+        <Button layoutX="405.0" layoutY="285.0" prefHeight="44.0" prefWidth="240.0" onAction="#abrirPenteadoCurto" text="Penteado Curto" />
+        <Label layoutX="235.0" layoutY="480.0" text="Projeto de POO - 6 classes com CRUD MySQL (Docker)" />
+    </children>
+</AnchorPane>
